@@ -1,0 +1,21 @@
+@use "tailwindcss";
+
+@theme inline {
+  --breakpoint-xl: 72rem;
+  --breakpoint-2xl: 72rem;
+
+  //--font-outfit: var(--font-outfit);
+
+  --radius-5xl: 3rem;
+  --radius-6xl: 4rem;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white;
+  }
+
+  .mirrored-display {
+    transform: scaleX(-1);
+  }
+}
